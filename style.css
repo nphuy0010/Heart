@@ -1,0 +1,20 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #000;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+canvas {
+    display: block;
+    /* Thêm một chút hiệu ứng glow cho toàn bộ canvas */
+    filter: drop-shadow(0 0 15px rgba(234, 128, 176, 0.5));
+}
